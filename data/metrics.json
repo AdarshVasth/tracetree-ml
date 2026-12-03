@@ -1,0 +1,38 @@
+[
+  {
+    "train_rows": 1000,
+    "distillation_rows": 600,
+    "test_rows": 400,
+    "student_depth": 2,
+    "student_leaves": 4,
+    "teacher_mae_vs_outcome": 1.021896492292727,
+    "student_mae_vs_outcome": 6.406318544041435,
+    "mean_baseline_mae_vs_outcome": 10.462367903736896,
+    "student_mae_vs_teacher": 6.3733871923298215,
+    "p95_absolute_teacher_gap": 15.261972098817358
+  },
+  {
+    "train_rows": 1000,
+    "distillation_rows": 600,
+    "test_rows": 400,
+    "student_depth": 3,
+    "student_leaves": 8,
+    "teacher_mae_vs_outcome": 1.021896492292727,
+    "student_mae_vs_outcome": 4.895507226238797,
+    "mean_baseline_mae_vs_outcome": 10.462367903736896,
+    "student_mae_vs_teacher": 4.803154561411578,
+    "p95_absolute_teacher_gap": 10.755295075190338
+  },
+  {
+    "train_rows": 1000,
+    "distillation_rows": 600,
+    "test_rows": 400,
+    "student_depth": 4,
+    "student_leaves": 15,
+    "teacher_mae_vs_outcome": 1.021896492292727,
+    "student_mae_vs_outcome": 3.592297331350414,
+    "mean_baseline_mae_vs_outcome": 10.462367903736896,
+    "student_mae_vs_teacher": 3.408023945167216,
+    "p95_absolute_teacher_gap": 8.056250901090745
+  }
+]
